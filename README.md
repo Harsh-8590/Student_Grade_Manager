@@ -5,13 +5,13 @@ A command-line Student Grade Manager built using Python. This project allows use
 ## Features
 
 - **Add Student:** Add a student with their name and marks in three subjects.
-- **Input Validation:** Accepts only valid names and integer marks between 0 and 100.
+- **Input Validation:** Accepts alphabetic names with spaces and integer marks between 0 and 100.
 - **Duplicate Prevention:** Prevents adding students with duplicate names.
 - **Calculate Average:** Calculates the average marks of a selected student.
 - **Calculate Grade:** Assigns grades based on the student's average.
 - **Find Topper and Lowest:** Identifies the student with the highest and lowest average marks.
 - **Student Report:** Displays all student records in a formatted table with marks, total, average, and grade.
-- **Case-Insensitive Search:** Finds students regardless of uppercase or lowercase letters.
+- **Case-Insensitive Name Matching:** Matches student names regardless of uppercase or lowercase letters.
 - **Interactive Menu:** Provides a simple menu to perform different operations.
 
 ## Grading System
@@ -26,13 +26,13 @@ A command-line Student Grade Manager built using Python. This project allows use
 ## Technologies Used
 
 - Python 3
-- Lists and Dictionaries
-- Functions
-- Loops and Conditional Statements
-- Match-Case
-- Exception Handling
+- Data Structures: Lists and Dictionaries
+- Functions and Loops
+- Conditional Statements and Match-Case
+- Exception Handling (try-except)
 - Lambda Functions
-- Built-in Functions (`sum`, `len`, `max`, `min`, `enumerate`)
+- Built-in Functions: sum(), len(), max(), min(), enumerate()
+- String Methods: strip(), replace(), lower(), isalpha()
 
 ## How to Run
 
@@ -45,20 +45,20 @@ git clone https://github.com/Harsh-8590/Student_Grade_Manager.git
 **2. Open the project folder**
 
 ```bash
-cd Student-Grade-Manager
+cd Student_Grade_Manager
 ```
 
 **3. Run the Python file**
 
 ```bash
-python main.py
+python Student_Grade_Manager.py
 ```
 
 No external Python libraries are required.
 
 ## Sample Project Execution
 
-The following example demonstrates how the application works from adding students to generating the final report.
+The following example demonstrates the complete workflow, including adding students, calculating averages and grades, identifying top performers, and generating the final report.
 
 ### 1. Main Menu
 
@@ -218,15 +218,18 @@ Student Not Found!
 ## Project Structure
 
 ```text
-Student-Grade-Manager/
+Student_Grade_Manager/
 │
-├── main.py
+├── Student_Grade_Manager.py
 └── README.md
 ```
+## Note
 
+Student records are stored temporarily in memory using a Python list.
+The records are not saved permanently and will be lost when the program exits.
 ## Learning Outcomes
 
-Through this project, I practiced:
+This project helped me understand and apply the following Python concepts:
 
 - Working with nested data structures using lists and dictionaries.
 - Creating and calling functions.
